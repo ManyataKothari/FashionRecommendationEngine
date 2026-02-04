@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fashion Recommender</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div id="overlay">
+
+    <!-- POPUP 1 : COLOR -->
+    <div class="popup active" id="popup1">
+        <h2>Select Color</h2>
+        <button onclick="setColor('Black')">Black</button>
+        <button onclick="setColor('White')">White</button>
+        <button onclick="setColor('Blue')">Blue</button>
+        <button onclick="setColor('Red')">Red</button>
+    </div>
+
+    <!-- POPUP 2 : STYLE -->
+    <div class="popup" id="popup2">
+        <h2>Select Style</h2>
+        <button onclick="setStyle('Casual')">Casual</button>
+        <button onclick="setStyle('90s')">90s</button>
+        <button onclick="setStyle('Trendy')">Trendy</button>
+        <button onclick="setStyle('Formal')">Formal</button>
+        <button class="back" onclick="backTo(1)">⬅ Back</button>
+    </div>
+
+    <!-- POPUP 3 : CATEGORY -->
+    <div class="popup" id="popup3">
+        <h2>Select Category</h2>
+        <button onclick="setCategory('Top')">Top</button>
+        <button onclick="setCategory('Bottom')">Bottom</button>
+        <button onclick="setCategory('Footwear')">Footwear</button>
+        <button class="back" onclick="backTo(2)">⬅ Back</button>
+    </div>
+
+</div>
+
+<!-- RESULTS -->
+<div id="results-container">
+    <h2 id="result-title"></h2>
+    <div id="results"></div>
+    <button class="back" onclick="restart()">⬅ Change Selection</button>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

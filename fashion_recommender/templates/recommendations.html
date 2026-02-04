@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Recommendations</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>Recommended Items</h1>
+<p id="summary"></p>
+
+<div class="recommendations">
+    <div class="card">🔥 Trendy Pick 1</div>
+    <div class="card">✨ Best Seller 2</div>
+    <div class="card">💎 Fashion Match 3</div>
+</div>
+
+<button class="back-btn" onclick="goBack()">← Back</button>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
